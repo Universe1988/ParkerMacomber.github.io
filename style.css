@@ -185,8 +185,11 @@ header {
 
 #about {
     max-width: 1100px;
-    margin: auto;
-    padding: 80px 20px;
+    margin: 80px auto;
+    padding: 60px 50px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
 }
 
 #about h2 {
@@ -205,7 +208,7 @@ header {
 
 .about-image img {
     width: 280px;
-    height: 330px:
+    height: 330px;
     border: 3px solid #d3d3d3;
     border-radius: 15px;
     object-fit: cover;
@@ -228,40 +231,9 @@ header {
 }
 
 .about-text p {
-    line-heigh: 1.8;
+    line-height: 1.8;
     margin-bottom: 15px;
     color: #666;
-}
-
-/*Information cards*/
-
-.info-cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.about-card {
-    backgroud: white;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.08)
-    transition: transform .3s ease;
-}
-
-.about-card:hover {
-    transform: translateY(-8px);
-}
-
-.about-card h3 {
-    font-size: 1.2rem;
-    margin-bottom: 15px;
-}
-
-.about-card p {
-    font-size: 0.95rem;
-    color: #666;
-    margin-bottom: 8px;
 }
 
 /*Projects*/
@@ -279,14 +251,12 @@ header {
 }
 
 .project-grid {
-
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
     gap: 25px;
 }
 
 .project-card {
-
     background: white;
     padding: 25px;
     border-radius: 12px;
@@ -295,12 +265,10 @@ header {
 }
 
 .project-card:hover {
-
     transform: translateY(-8px);
 }
 
 .project-card a {
-
     text-decoration: none;
     color: #2563eb;
 }
@@ -308,7 +276,6 @@ header {
 /* Skills */
 
 .skills-container {
-
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
@@ -316,7 +283,6 @@ header {
 }
 
 .skill {
-
     background: #2563eb;
     color: white;
     padding: 12px 20px;
@@ -326,7 +292,6 @@ header {
 /* Contact */
 
 .contact-links {
-
     display: flex;
     text-align: center;
     justify-content: center;
@@ -334,8 +299,15 @@ header {
     margin-top: 25px;
 }
 
-.contact-links a {
+.contact-links p {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    fap:30px;
+    margin-top: 25px;
+}
 
+.contact-links a {
     text-decoration: none;
     color: #2563eb;
 }
@@ -356,9 +328,12 @@ body.dark-mode .project-card {
     color: white;
 }
 
+body.dark-mode #about {
+    background: #1e1e1e;
+}
+
 body.dark-mode .about-card {
     background: #242424;
-    color: white;
 }
 
 body.dark-mode footer {
