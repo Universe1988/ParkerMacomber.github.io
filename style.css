@@ -184,10 +184,10 @@ header {
 /* About Section */
 
 #about {
-    padding: 100px 8%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 20px;
 }
-
-/* Heading */
 
 #about h2 {
     text-align: center;
@@ -199,20 +199,17 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 60px;
-    max-width: 1100px;
-    margin: auto;
-}
+    gap: 50px;
+    margin-bottom: 60px;
 }
 
 .about-image img {
     width: 280px;
     height: 330px:
-
     border: 3px solid #d3d3d3;
     border-radius: 15px;
     object-fit: cover;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 5px 200px rgba(0, 0, 0, 0.12);
 }
 
 .about-text {
@@ -240,17 +237,15 @@ header {
 
 .info-cards {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-    max-width: 1100px:
-    margin: 60px auto 0;
 }
 
 .about-card {
     backgroud: white;
-    padding: 25px 20px;
+    padding: 25px;
     border-radius: 12px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.2)
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08)
     transition: transform .3s ease;
 }
 
@@ -259,12 +254,12 @@ header {
 }
 
 .about-card h3 {
-    font-size: 2rem;
+    font-size: 1.2rem;
     margin-bottom: 15px;
 }
 
-.about-card p{
-    font-size: 1rem;
+.about-card p {
+    font-size: 0.95rem;
     color: #666;
     margin-bottom: 8px;
 }
